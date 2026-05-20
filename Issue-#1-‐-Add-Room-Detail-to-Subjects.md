@@ -1,5 +1,3 @@
-# Add room/location detail to Subject registration (#1)
-
 ## Issue Description & Requirements
 
 As it is implemented by most scheduling applications and also very convenient from a university student's point of view, the subject registration in the app should include a room or location option. Although a placeholder for this field existed in the data model, it was not being utilized or exposed to the user.
