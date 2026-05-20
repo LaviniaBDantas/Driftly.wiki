@@ -1,5 +1,3 @@
-# **Support multiple class types (Lecture vs. Lab) (#2)**
-
 ## Issue Description & Requirements
 
 As it is required by most university academic systems and also very convenient from an information systems student's point of view, the application should include a way to separate different components of the same subject, such as theoretical lectures and practical labs.
