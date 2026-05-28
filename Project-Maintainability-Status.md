@@ -6,7 +6,7 @@ The codebase is exceptionally well-structured and straightforward. It avoids unn
 
 While the code is highly readable, introducing more inline comments explaining specific business rules or adding a brief architectural overview in the repository would make it even easier for first-time contributors to navigate without deep-diving into every file.
 
-## Application Knowledge & Usability (UX): Grade 
+## Application Knowledge & Usability (UX): Grade B
 
 Because I (Lavínia) was already familiar with the application as a regular user, it was very easy to identify the UX (User Experience) bottlenecks that were preventing a seamless workflow. This prior domain knowledge compensated for the lack of extensive formal documentation and made feature planning straightforward.
 
